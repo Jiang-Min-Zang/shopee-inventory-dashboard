@@ -27,7 +27,7 @@
       跳至主要內容
     </a>
 
-    <v-app-bar title="青禾配件｜賣場庫存">
+    <v-app-bar title="麥可賣場庫存系統">
       <template v-if="!mdAndUp" #prepend>
         <v-app-bar-nav-icon
           :aria-expanded="drawer"
